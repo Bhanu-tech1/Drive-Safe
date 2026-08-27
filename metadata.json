@@ -1,0 +1,12 @@
+{
+  "name": "Driver Alert & Fatigue Detection System",
+  "description": "Smart vehicle driver safety dashboard with real-time camera AI monitoring for eye closure, 3D interactive vehicle road simulation with lane deviation and drink & drive swerving tracking, RED hazard warning light indicator, 5-second emergency wake-up horn and voice alerts, Automatic Emergency Braking (AEB) with forward collision radar, over-speed alerts, accident SOS with GPS SMS, and exterior distress beacon.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
